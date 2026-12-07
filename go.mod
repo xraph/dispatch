@@ -14,33 +14,33 @@ require (
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/redis v0.45.0
 	github.com/vmihailenco/msgpack/v5 v5.4.1
-	github.com/xraph/chronicle v1.11.0
-	github.com/xraph/forge v1.14.1
-	github.com/xraph/forge/extensions/auth v1.14.1
+	github.com/xraph/chronicle v1.11.2
+	github.com/xraph/forge v1.14.3
+	github.com/xraph/forge/extensions/auth v1.14.3
 	github.com/xraph/go-utils v1.5.1
-	github.com/xraph/grove v1.10.3
-	github.com/xraph/grove/drivers/mongodriver v1.10.3
-	github.com/xraph/grove/drivers/pgdriver v1.10.3
-	github.com/xraph/grove/drivers/sqlitedriver v1.10.3
-	github.com/xraph/grove/kv v1.10.3
-	github.com/xraph/grove/kv/drivers/redisdriver v1.10.3
+	github.com/xraph/grove v1.10.6
+	github.com/xraph/grove/drivers/mongodriver v1.10.6
+	github.com/xraph/grove/drivers/pgdriver v1.10.6
+	github.com/xraph/grove/drivers/sqlitedriver v1.10.6
+	github.com/xraph/grove/kv v1.10.6
+	github.com/xraph/grove/kv/drivers/redisdriver v1.10.6
 	github.com/xraph/relay v1.8.4
-	github.com/xraph/trove v1.8.2
+	github.com/xraph/trove v1.8.4
 	github.com/xraph/vessel v1.0.8
 	github.com/xraph/warden v1.8.5
 	github.com/zeebo/blake3 v0.2.4
 	go.jetify.com/typeid/v2 v2.0.0-alpha.3
-	go.mongodb.org/mongo-driver/v2 v2.10.0
+	go.mongodb.org/mongo-driver/v2 v2.10.1
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
-	go.opentelemetry.io/otel v1.47.0
-	go.opentelemetry.io/otel/sdk v1.47.0
-	go.opentelemetry.io/otel/trace v1.47.0
+	go.opentelemetry.io/otel v1.48.0
+	go.opentelemetry.io/otel/sdk v1.48.0
+	go.opentelemetry.io/otel/trace v1.48.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/time v0.16.0
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
+	k8s.io/api v0.37.3
+	k8s.io/apimachinery v0.37.3
+	k8s.io/client-go v0.37.3
 )
 
 require (
@@ -161,15 +161,15 @@ require (
 	github.com/xraph/confy v1.1.0 // indirect
 	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
-	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
+	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp v0.23.0 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.47.0 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.47.0 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.47.0 // indirect
-	go.opentelemetry.io/otel/log v1.47.0 // indirect
-	go.opentelemetry.io/otel/metric v1.47.0 // indirect
+	go.opentelemetry.io/otel/log v1.48.0 // indirect
+	go.opentelemetry.io/otel/metric v1.48.0 // indirect
 	go.opentelemetry.io/otel/sdk/log v1.47.0 // indirect
-	go.opentelemetry.io/otel/sdk/metric v1.47.0 // indirect
+	go.opentelemetry.io/otel/sdk/metric v1.48.0 // indirect
 	go.opentelemetry.io/proto/otlp v1.11.1 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.5 // indirect
