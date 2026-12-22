@@ -354,8 +354,8 @@ github.com/xraph/grove/kv/drivers/redisdriver v1.10.3 h1:0dJYfizIMxM1lOgdFSAbf4s
 github.com/xraph/grove/kv/drivers/redisdriver v1.10.3/go.mod h1:4mAi3I+9Li2zNaBXa2TGUf9aGHlGAAvdbE6WdkfqyZg=
 github.com/xraph/relay v1.8.4 h1:uvr0En0uwJ55+wi4cZenxxfcIUrZKr1oA0slmHEjY0o=
 github.com/xraph/relay v1.8.4/go.mod h1:Wcj0w9fODHaCibj9Vs0fiUnaMGINPnpqyaCUQFsDkuU=
-github.com/xraph/trove v1.8.2 h1:rPe55n9keHQgQ3iSmCyiv2JNfjjlE0yozqeARmeIz8Q=
-github.com/xraph/trove v1.8.2/go.mod h1:o4vj40DSHOgS5+uayf87zFiXhZ8b9owb3UXjZBYZOT8=
+github.com/xraph/trove v1.8.5 h1:filOmcp6vzyf0knkOJp+4p3fDL/65nCFLTl0hoBT88I=
+github.com/xraph/trove v1.8.5/go.mod h1:4aDFrLYZeOYS5MB3liBIyLiEgCtYYJL6+OxeEr6cZ3A=
 github.com/xraph/vessel v1.0.8 h1:fib6YCuy29+JaC0wOunLZ9xZpbTHwSATKhD7XXrbqNw=
 github.com/xraph/vessel v1.0.8/go.mod h1:oHMdMd7fOg9Jv34x+Hx5ZKOHoT5rfbLvmMNs1MBt3ss=
 github.com/xraph/warden v1.8.5 h1:X1tsj4UPbJ0n2ygRt7TpPQWl95fnUJoHk6UaUJajdKg=
