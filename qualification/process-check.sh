@@ -8,7 +8,7 @@ cleanup() {
   rm -rf "$process_dir"
 }
 trap cleanup EXIT
-export GOWORK=off GOTOOLCHAIN=go1.27.4
+export GOWORK=off GOTOOLCHAIN=go1.27.5
 cd "$root"
 
 # Metadata survives private binary and credential cleanup, including failed runs.

@@ -12,7 +12,7 @@ Dispatch is an open-source durable execution library for Go. You import it, hand
 
 ## Quick start
 
-Use [Go 1.27.4 or later](https://go.dev/dl/), matching the patched toolchain used by CI and releases. This uses the in-memory store, so there's nothing else to install:
+Use [Go 1.27.5 or later](https://go.dev/dl/), matching the patched toolchain used by CI and releases. This uses the in-memory store, so there's nothing else to install:
 
 ```bash
 mkdir hello-dispatch
